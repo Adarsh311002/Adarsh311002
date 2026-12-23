@@ -68,4 +68,4 @@ Independent software development delivered through Stillness X since 2022,
 working directly with clients from requirements and solution design through
 development, integration and deployment.
 
-[stillnessx.space](https://stillnessx.space/)
+[stillnessx.xyz](https://stillnessx.xyz/)
